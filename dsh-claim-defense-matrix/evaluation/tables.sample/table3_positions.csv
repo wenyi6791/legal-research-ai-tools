@@ -1,0 +1,9 @@
+﻿kind,位置,金标准数,预测数,TP,FP,FN,Precision,Recall,Micro-F1,Macro-F1
+occurAssert,发生主张,2,2,2,0,0,1,1,1,1
+denyFact,事实否认,3,3,3,0,0,1,1,1,1
+formation,形成变动,0,0,0,0,0,—,—,—,—
+remedyClaim,救济请求,2,2,2,0,0,1,1,1,1
+barrierDef,权利障碍抗辩,0,0,0,0,0,—,—,—,—
+extinctDef,权利消灭抗辩,3,2,2,0,1,1,0.667,0.800,0.667
+barDef,权利阻止抗辩,0,1,0,1,0,0,—,0,0
+rebuttal,再抗辩,0,0,0,0,0,—,—,—,—

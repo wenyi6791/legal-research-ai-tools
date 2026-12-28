@@ -1,0 +1,4 @@
+﻿caseId,groupId,title,matched,goldFacts,predFacts,matchedFacts,positionMacroF1,microPrecision,microRecall,microF1,counterpartyAccuracy,matterExactAccuracy,priorityAccuracy,targetClaimAccuracy,courtViewAccuracy,partialSupportF1,anchorHitRate,missingQuoteRate,hallucinatedDefenseRate,omittedDefenseRate,obligationsGold,obligationsPred,obligationsPrecision,obligationsRecall,obligationsF1,elementExpected,elementCovered,elementCoverage,normPrecision,normRecall,normF1,normTimeAccuracy,normTimeViolations,adoptionRateAllPred,adoptionRateRespondedPred
+G001,D001,甲诉乙民间借贷纠纷,1,4,5,4,0.8,0.8,1,0.888888888888889,1,1,0.75,1,0.5,0,0.8,0,0.3333333333333333,0,1,1,1,1,1,5,5,1,0.6,0.75,0.6666666666666665,0.8,1,0,0
+G002,D001,乙与甲民间借贷纠纷二审,1,2,2,2,1,1,1,1,1,1,1,1,1,1,0.5,0,0,0,1,1,1,1,1,3,3,1,1,1,1,1,0,0.5,1
+G003,D002,丙公司诉丁公司买卖合同纠纷,1,4,3,3,0.75,1,0.75,0.8571428571428571,1,1,1,1,0.6666666666666666,,1,0,0,0.5,2,1,1,0.5,0.6666666666666666,6,5,0.8333333333333334,1,0.75,0.8571428571428571,1,0,0,0

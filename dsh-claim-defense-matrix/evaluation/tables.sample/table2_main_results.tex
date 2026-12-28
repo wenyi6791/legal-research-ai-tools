@@ -1,0 +1,32 @@
+% 需要导言区：\usepackage{booktabs}
+\begin{table}[htbp]
+  \centering
+  \caption{主要评测结果（案件级宏平均与聚类 bootstrap 95\% 置信区间）}
+  \label{tab:cdm-main}
+  \begin{tabular}{llcc}
+    \toprule
+    指标 & Metric & 均值 & 95\% CI \\
+    \midrule
+    八位置 Macro-F1 & Position macro-F1 & 0.850 & 0.850 [0.750, 0.900] \\
+    八位置 Macro-F1（严格） & Position macro-f1 (strict) & 0.917 & 0.917 \\
+    事实抽取 micro-F1（案均） & Fact micro-f1 (case avg.) & 0.915 & 0.915 [0.857, 0.944] \\
+    争点事项精确一致率 & Matter exact acc. & 1 & 1 [1, 1] \\
+    主备位识别准确率 & Priority acc. & 0.917 & 0.917 [0.875, 1] \\
+    诉请配对准确率 & Claim-link acc. & 1 & 1 [1, 1] \\
+    法院态度四分类准确率 & Court-view acc. & 0.722 & 0.722 [0.667, 0.750] \\
+    “部分支持”专项 F1 & Partial-support f1 & 0.500 & 0.500 [0.500, 0.500] \\
+    引文页码锚点命中率 & Citation anchor hit rate & 0.767 & 0.767 [0.650, 1] \\
+    虚构抗辩率（越低越好） & Hallucinated defense rate (↓) & 0.111 & 0.111 [0, 0.167] \\
+    遗漏抗辩率（越低越好） & Omitted defense rate (↓) & 0.167 & 0.167 [0, 0.500] \\
+    实体义务三元组 F1（案均） & Obligation triple f1 & 0.889 & 0.889 [0.667, 1] \\
+    要件覆盖率 & Element coverage & 0.944 & 0.944 [0.833, 1] \\
+    法条引用 F1 & Norm citation f1 & 0.841 & 0.841 [0.833, 0.857] \\
+    法条时点适用正确率 & Norm time-valid acc. & 0.933 & 0.933 [0.900, 1] \\
+    抗辩支持率（全部分母，预测） & Adoption rate (all pred.) & 0.167 & 0.167 [0, 0.250] \\
+    抗辩支持率（回应分母，预测） & Adoption rate (responded pred.) & 0.333 & 0.333 [0, 0.500] \\
+    抗辩支持率（全部分母，金标准） & Adoption rate (all gold) & 0.333 & 0.333 \\
+    抗辩支持率（回应分母，金标准） & Adoption rate (responded gold) & 0.500 & 0.500 \\
+    \bottomrule
+  \end{tabular}
+  \par\smallskip{\footnotesize 注：置信区间按同一纠纷分组（groupId）聚类自助抽样得到；虚构抗辩率与遗漏抗辩率越低越好。}
+\end{table}

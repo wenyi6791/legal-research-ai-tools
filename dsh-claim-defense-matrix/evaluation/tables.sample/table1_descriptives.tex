@@ -1,0 +1,29 @@
+% 需要导言区：\usepackage{booktabs}
+\begin{table}[htbp]
+  \centering
+  \caption{数据集规模与双人标注一致性}
+  \label{tab:cdm-desc}
+  \begin{tabular}{lr}
+    \toprule
+    项目 & 数值 \\
+    \midrule
+    金标准案件数 & 3 \\
+    匹配预测案件数 & 3 \\
+    缺预测案件数 & 0 \\
+    金标准事实条目 & 10 \\
+    预测事实条目 & 10 \\
+    已配对事实条目 & 9 \\
+    金标准义务条目 & 4 \\
+    预测义务条目 & 3 \\
+    双人标注对齐事实数 & 6 \\
+    Kappa：kind & 1（几乎完全一致（almost perfect），n=6） \\
+    Kappa：priority & 0（轻微（slight），n=6） \\
+    Kappa：courtView & 0.379（一般（fair），n=6） \\
+    Kappa：matter & 1（几乎完全一致（almost perfect），n=6） \\
+    Kappa：claimId & —（不可计算（边际分布退化，观察一致率=1），n=6） \\
+    Kappa：defenseFailureType & 0（轻微（slight），n=6） \\
+    Kappa：claims.outcome & 0（轻微（slight），n=2） \\
+    \bottomrule
+  \end{tabular}
+  \par\smallskip{\footnotesize 注：Kappa 按事实单元对齐后计算；区间判定采用 Landis \& Koch 标准。}
+\end{table}

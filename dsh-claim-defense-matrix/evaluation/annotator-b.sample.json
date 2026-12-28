@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "cdm-annotator-v2",
+  "cases": [
+    {
+      "caseId": "G001",
+      "groupId": "D001",
+      "facts": [
+        {
+          "id": "F1",
+          "holder": "甲",
+          "kind": "occurAssert",
+          "matter": "借款",
+          "priority": "主位",
+          "courtView": "部分支持",
+          "claimId": "Q1"
+        },
+        {
+          "id": "F2",
+          "holder": "乙",
+          "kind": "denyFact",
+          "matter": "借款",
+          "priority": "主位",
+          "courtView": "法院未回应",
+          "claimId": "Q1"
+        },
+        {
+          "id": "F3",
+          "holder": "乙",
+          "kind": "extinctDef",
+          "matter": "借款",
+          "priority": "主位",
+          "courtView": "不支持",
+          "claimId": "Q1"
+        },
+        {
+          "id": "F4",
+          "holder": "甲",
+          "kind": "remedyClaim",
+          "matter": "利息",
+          "priority": "主位",
+          "courtView": "",
+          "claimId": "Q1"
+        }
+      ],
+      "claims": [
+        {
+          "id": "Q1",
+          "outcome": "部分支持"
+        }
+      ]
+    },
+    {
+      "caseId": "G002",
+      "groupId": "D001",
+      "facts": [
+        {
+          "id": "F1",
+          "holder": "乙",
+          "kind": "extinctDef",
+          "matter": "借款",
+          "priority": "主位",
+          "courtView": "支持",
+          "claimId": "Q1"
+        },
+        {
+          "id": "F2",
+          "holder": "甲",
+          "kind": "denyFact",
+          "matter": "借款",
+          "priority": "主位",
+          "courtView": "",
+          "claimId": "Q1"
+        }
+      ],
+      "claims": [
+        {
+          "id": "Q1",
+          "outcome": "支持"
+        }
+      ]
+    }
+  ]
+}

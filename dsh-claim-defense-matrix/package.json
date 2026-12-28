@@ -1,0 +1,34 @@
+{
+  "name": "dsh-claim-defense-matrix",
+  "version": "2.0.0",
+  "description": "请求权—抗辩矩阵 v2 · 双账本攻防建模与实证评测工作台（PDF 版面重排/OCR、LLM 结构化抽取+引文逐字硬校验、本地法条 RAG 与时点适用、要件树与 Critic 复核、金标准评测与防泄漏划分、15 表 Excel）",
+  "scripts": {
+    "build": "node scripts/build-client.mjs",
+    "test": "node tests/test_extraction.cjs && node tests/test_deep.cjs && node tests/test_eval.cjs && node tests/test_service.mjs && node tests/test_client.cjs"
+  },
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": ["index.js", "lib", "src", "scripts", "evaluation", "tests", "vendor", "cordis.patch.yml", "README.md"],
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.3"
+  }
+}

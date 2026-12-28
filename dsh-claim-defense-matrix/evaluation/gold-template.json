@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "cdm-gold-v2",
+  "annotationGuide": "evaluation/README-标注指南.md",
+  "note": "金标准标注模板：每个案件一条；facts/obligations/claims 必须逐条人工核对；同一纠纷的一审、二审、再审共用 groupId；标注完成后填写 annotator 与 annotatedAt，并保存为独立的标注者文件。",
+  "cases": [
+    {
+      "caseId": "G001",
+      "groupId": "D001",
+      "title": "",
+      "caseNumber": "",
+      "court": "",
+      "causeOfAction": "",
+      "procedure": "一审",
+      "parties": [
+        "原告",
+        "被告"
+      ],
+      "legalDates": {
+        "contractDate": "",
+        "factDate": "",
+        "filingDate": "",
+        "judgmentDate": ""
+      },
+      "documentText": "",
+      "pageRanges": [],
+      "claims": [
+        {
+          "id": "Q1",
+          "claimant": "原告",
+          "respondent": "被告",
+          "text": "",
+          "amount": "",
+          "matter": "",
+          "outcome": ""
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "holder": "原告",
+          "counterparty": "被告",
+          "kind": "occurAssert",
+          "matter": "",
+          "priority": "主位",
+          "modality": "正式主张",
+          "claimId": "Q1",
+          "proceduralStage": "一审本诉",
+          "event": "",
+          "courtView": "",
+          "defenseFailureType": "",
+          "remedy": "",
+          "quote": "",
+          "page": 1,
+          "normBasis": []
+        }
+      ],
+      "obligations": [
+        {
+          "id": "O1",
+          "debtor": "被告",
+          "creditor": "原告",
+          "obligorType": "主债务人",
+          "obligationType": "给付金钱",
+          "matter": "",
+          "content": "",
+          "amount": "",
+          "dueDate": "",
+          "status": "存续",
+          "quote": "",
+          "page": 1
+        }
+      ],
+      "expectedElementIds": [],
+      "expectedElementStatus": {},
+      "expectedNorms": [],
+      "annotator": "",
+      "annotatedAt": "",
+      "reviewStatus": "待复核",
+      "notes": ""
+    }
+  ]
+}

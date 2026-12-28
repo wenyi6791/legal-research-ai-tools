@@ -1,0 +1,930 @@
+{
+  "schemaVersion": "cdm-gold-v2",
+  "generatedAt": "2026-12-28T08:29:34.720Z",
+  "caseCount": 3,
+  "matchedCaseCount": 3,
+  "missingPred": [],
+  "unmatchedPred": [],
+  "totals": {
+    "goldFacts": 10,
+    "predFacts": 10,
+    "matchedFacts": 9,
+    "goldObligations": 4,
+    "predObligations": 3,
+    "anchorChecked": 10,
+    "normTimeChecked": 9,
+    "normTimeViolations": 1,
+    "normTimeUnevaluated": 0,
+    "casesMissingReasoning": 0,
+    "casesWithoutDoc": 0
+  },
+  "factMicro": {
+    "tp": 9,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.9,
+    "recall": 0.9,
+    "f1": 0.9
+  },
+  "obligationMicro": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1,
+    "recall": 0.75,
+    "f1": 0.8571
+  },
+  "factMacro": {
+    "positionMacroF1": 0.85,
+    "positionMacroF1Strict": 0.9167,
+    "microPrecision": 0.9333,
+    "microRecall": 0.9167,
+    "microF1": 0.9153,
+    "counterpartyAccuracy": 1,
+    "matterExactAccuracy": 1,
+    "priorityAccuracy": 0.9167,
+    "targetClaimAccuracy": 1,
+    "courtViewAccuracy": 0.7222,
+    "partialSupportF1": 0.5,
+    "anchorHitRate": 0.7667,
+    "missingQuoteRate": 0,
+    "hallucinatedDefenseRate": 0.1111,
+    "omittedDefenseRate": 0.1667,
+    "obligationsPrecision": 1,
+    "obligationsRecall": 0.8333,
+    "obligationsF1": 0.8889,
+    "elementCoverage": 0.9444,
+    "normPrecision": 0.8667,
+    "normRecall": 0.8333,
+    "normF1": 0.8413,
+    "normTimeAccuracy": 0.9333,
+    "adoptionRateAllPred": 0.1667,
+    "adoptionRateRespondedPred": 0.3333,
+    "adoptionRateAllGold": 0.3333,
+    "adoptionRateRespondedGold": 0.5
+  },
+  "perKind": {
+    "occurAssert": {
+      "gold": 2,
+      "pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "macroF1": 1,
+      "cases": 2
+    },
+    "denyFact": {
+      "gold": 3,
+      "pred": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "macroF1": 1,
+      "cases": 3
+    },
+    "formation": {
+      "gold": 0,
+      "pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "macroF1": null,
+      "cases": 0
+    },
+    "remedyClaim": {
+      "gold": 2,
+      "pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "macroF1": 1,
+      "cases": 2
+    },
+    "barrierDef": {
+      "gold": 0,
+      "pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "macroF1": null,
+      "cases": 0
+    },
+    "extinctDef": {
+      "gold": 3,
+      "pred": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1,
+      "recall": 0.6666666666666666,
+      "f1": 0.8,
+      "macroF1": 0.6667,
+      "cases": 3
+    },
+    "barDef": {
+      "gold": 0,
+      "pred": 1,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0,
+      "recall": null,
+      "f1": 0,
+      "macroF1": 0,
+      "cases": 1
+    },
+    "rebuttal": {
+      "gold": 0,
+      "pred": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "macroF1": null,
+      "cases": 0
+    }
+  },
+  "perCase": [
+    {
+      "caseId": "G001",
+      "groupId": "D001",
+      "title": "甲诉乙民间借贷纠纷",
+      "matched": true,
+      "metrics": {
+        "goldFacts": 4,
+        "predFacts": 5,
+        "matchedFacts": 4,
+        "positionMacroF1": 0.8,
+        "positionMacroF1Strict": 1,
+        "microPrecision": 0.8,
+        "microRecall": 1,
+        "microF1": 0.888888888888889,
+        "perKind": {
+          "occurAssert": {
+            "gold": 1,
+            "pred": 1,
+            "matched": 1,
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "denyFact": {
+            "gold": 1,
+            "pred": 1,
+            "matched": 1,
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "formation": {
+            "gold": 0,
+            "pred": 0,
+            "matched": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "remedyClaim": {
+            "gold": 1,
+            "pred": 1,
+            "matched": 1,
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "barrierDef": {
+            "gold": 0,
+            "pred": 0,
+            "matched": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "extinctDef": {
+            "gold": 1,
+            "pred": 1,
+            "matched": 1,
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "barDef": {
+            "gold": 0,
+            "pred": 1,
+            "matched": 0,
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0,
+            "recall": null,
+            "f1": 0
+          },
+          "rebuttal": {
+            "gold": 0,
+            "pred": 0,
+            "matched": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          }
+        },
+        "counterpartyAccuracy": 1,
+        "matterExactAccuracy": 1,
+        "priorityAccuracy": 0.75,
+        "targetClaimAccuracy": 1,
+        "courtViewAccuracy": 0.5,
+        "partialSupportPrecision": null,
+        "partialSupportRecall": 0,
+        "partialSupportF1": 0,
+        "partialGold": 1,
+        "partialPred": 0,
+        "anchorChecked": 5,
+        "anchorHitRate": 0.8,
+        "missingQuoteRate": 0,
+        "hallucinatedDefenseRate": 0.3333333333333333,
+        "omittedDefenseRate": 0,
+        "obligationsGold": 1,
+        "obligationsPred": 1,
+        "obligationsTp": 1,
+        "obligationsPrecision": 1,
+        "obligationsRecall": 1,
+        "obligationsF1": 1,
+        "elementGoldSpecified": true,
+        "elementExpected": 5,
+        "elementCovered": 5,
+        "elementCoverage": 1,
+        "elementCoverageNote": "金标准指定要件",
+        "normGold": 4,
+        "normPred": 5,
+        "normPrecision": 0.6,
+        "normRecall": 0.75,
+        "normF1": 0.6666666666666665,
+        "normTimeChecked": 5,
+        "normTimeAccuracy": 0.8,
+        "normTimeViolations": 1,
+        "normTimeUnevaluated": 0,
+        "adoptionRateAllPred": 0,
+        "adoptionRateRespondedPred": 0,
+        "adoptionRateAllGold": 0,
+        "adoptionRateRespondedGold": 0,
+        "defenseTotalPred": 3,
+        "defenseRespondedPred": 2,
+        "defenseNotAddressedPred": 0
+      }
+    },
+    {
+      "caseId": "G002",
+      "groupId": "D001",
+      "title": "乙与甲民间借贷纠纷二审",
+      "matched": true,
+      "metrics": {
+        "goldFacts": 2,
+        "predFacts": 2,
+        "matchedFacts": 2,
+        "positionMacroF1": 1,
+        "positionMacroF1Strict": 1,
+        "microPrecision": 1,
+        "microRecall": 1,
+        "microF1": 1,
+        "perKind": {
+          "occurAssert": {
+            "gold": 0,
+            "pred": 0,
+            "matched": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "denyFact": {
+            "gold": 1,
+            "pred": 1,
+            "matched": 1,
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "formation": {
+            "gold": 0,
+            "pred": 0,
+            "matched": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "remedyClaim": {
+            "gold": 0,
+            "pred": 0,
+            "matched": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "barrierDef": {
+            "gold": 0,
+            "pred": 0,
+            "matched": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "extinctDef": {
+            "gold": 1,
+            "pred": 1,
+            "matched": 1,
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "barDef": {
+            "gold": 0,
+            "pred": 0,
+            "matched": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "rebuttal": {
+            "gold": 0,
+            "pred": 0,
+            "matched": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          }
+        },
+        "counterpartyAccuracy": 1,
+        "matterExactAccuracy": 1,
+        "priorityAccuracy": 1,
+        "targetClaimAccuracy": 1,
+        "courtViewAccuracy": 1,
+        "partialSupportPrecision": 1,
+        "partialSupportRecall": 1,
+        "partialSupportF1": 1,
+        "partialGold": 1,
+        "partialPred": 1,
+        "anchorChecked": 2,
+        "anchorHitRate": 0.5,
+        "missingQuoteRate": 0,
+        "hallucinatedDefenseRate": 0,
+        "omittedDefenseRate": 0,
+        "obligationsGold": 1,
+        "obligationsPred": 1,
+        "obligationsTp": 1,
+        "obligationsPrecision": 1,
+        "obligationsRecall": 1,
+        "obligationsF1": 1,
+        "elementGoldSpecified": true,
+        "elementExpected": 3,
+        "elementCovered": 3,
+        "elementCoverage": 1,
+        "elementCoverageNote": "金标准指定要件",
+        "normGold": 1,
+        "normPred": 1,
+        "normPrecision": 1,
+        "normRecall": 1,
+        "normF1": 1,
+        "normTimeChecked": 1,
+        "normTimeAccuracy": 1,
+        "normTimeViolations": 0,
+        "normTimeUnevaluated": 0,
+        "adoptionRateAllPred": 0.5,
+        "adoptionRateRespondedPred": 1,
+        "adoptionRateAllGold": 0.5,
+        "adoptionRateRespondedGold": 1,
+        "defenseTotalPred": 2,
+        "defenseRespondedPred": 1,
+        "defenseNotAddressedPred": 0
+      }
+    },
+    {
+      "caseId": "G003",
+      "groupId": "D002",
+      "title": "丙公司诉丁公司买卖合同纠纷",
+      "matched": true,
+      "metrics": {
+        "goldFacts": 4,
+        "predFacts": 3,
+        "matchedFacts": 3,
+        "positionMacroF1": 0.75,
+        "positionMacroF1Strict": 0.75,
+        "microPrecision": 1,
+        "microRecall": 0.75,
+        "microF1": 0.8571428571428571,
+        "perKind": {
+          "occurAssert": {
+            "gold": 1,
+            "pred": 1,
+            "matched": 1,
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "denyFact": {
+            "gold": 1,
+            "pred": 1,
+            "matched": 1,
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "formation": {
+            "gold": 0,
+            "pred": 0,
+            "matched": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "remedyClaim": {
+            "gold": 1,
+            "pred": 1,
+            "matched": 1,
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "barrierDef": {
+            "gold": 0,
+            "pred": 0,
+            "matched": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "extinctDef": {
+            "gold": 1,
+            "pred": 0,
+            "matched": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": null,
+            "recall": 0,
+            "f1": 0
+          },
+          "barDef": {
+            "gold": 0,
+            "pred": 0,
+            "matched": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          },
+          "rebuttal": {
+            "gold": 0,
+            "pred": 0,
+            "matched": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null
+          }
+        },
+        "counterpartyAccuracy": 1,
+        "matterExactAccuracy": 1,
+        "priorityAccuracy": 1,
+        "targetClaimAccuracy": 1,
+        "courtViewAccuracy": 0.6666666666666666,
+        "partialSupportPrecision": null,
+        "partialSupportRecall": null,
+        "partialSupportF1": null,
+        "partialGold": 0,
+        "partialPred": 0,
+        "anchorChecked": 3,
+        "anchorHitRate": 1,
+        "missingQuoteRate": 0,
+        "hallucinatedDefenseRate": 0,
+        "omittedDefenseRate": 0.5,
+        "obligationsGold": 2,
+        "obligationsPred": 1,
+        "obligationsTp": 1,
+        "obligationsPrecision": 1,
+        "obligationsRecall": 0.5,
+        "obligationsF1": 0.6666666666666666,
+        "elementGoldSpecified": true,
+        "elementExpected": 6,
+        "elementCovered": 5,
+        "elementCoverage": 0.8333333333333334,
+        "elementCoverageNote": "金标准指定要件",
+        "normGold": 4,
+        "normPred": 3,
+        "normPrecision": 1,
+        "normRecall": 0.75,
+        "normF1": 0.8571428571428571,
+        "normTimeChecked": 3,
+        "normTimeAccuracy": 1,
+        "normTimeViolations": 0,
+        "normTimeUnevaluated": 0,
+        "adoptionRateAllPred": 0,
+        "adoptionRateRespondedPred": 0,
+        "adoptionRateAllGold": 0.5,
+        "adoptionRateRespondedGold": 0.5,
+        "defenseTotalPred": 1,
+        "defenseRespondedPred": 1,
+        "defenseNotAddressedPred": 0
+      }
+    }
+  ],
+  "notes": [
+    "八位置 Macro-F1：对金标准或预测中出现过的位置类别分别计算 P/R/F1 后取算术平均（positionMacroF1Strict 仅对金标准出现过的类别取平均）。perKind 中 precision/recall/f1 为跨案池化（micro）口径，macroF1 为案件级 F1 的算术平均。",
+    "字段准确率（counterparty / matterExact / priority / targetClaim / courtView）在贪心一对一匹配的已配对事实上计算；匹配要求 holder 相同、kind 相同且 matter 相似度≥0.6。",
+    "priority 比较按“备位 / 主位 / 独立 / 空”分桶：空与“主位”视为不同桶；若标注规范允许缺省，请在标注时将默认主位统一填“主位”（或在代码中调整 priorityBucket）。",
+    "引文页码锚点命中率：预测事实的 quote 去掉空白与标点后，必须能在其所标注页码的原文切片中找到；金标准案件未附 documentText 时该指标不参与平均（totals.casesWithoutDoc 记录受影响案件数）。",
+    "虚构抗辩率 = 未被匹配的预测防御性条目 / 全部预测防御性条目；遗漏抗辩率 = 未被匹配的金标准防御性条目 / 全部金标准防御性条目。防御性条目指 denyFact/barrierDef/extinctDef/barDef/rebuttal。",
+    "义务三元组：debtor、creditor 必须完全相同，content 相似度≥0.6 或金额误差≤1% 方可配对；obligationMicro 为池化 P/R/F1。",
+    "要件覆盖率：分子为预测要件检视中状态非 missing/notRaised 的要件数；分母优先取金标准 expectedElementIds（标注者指定本案应检视要件），缺省时退回按案由匹配的要件模板（模板参考口径，仅为下限）。",
+    "法条引用按 normId 集合比较（无法解析的原文引用记 raw: 前缀）；时点适用正确率只统计可判定时点的预测引用，缺少日期或未收录条文的引用计入 normTimeUnevaluated 而不计入分母。",
+    "采纳率两种分母：rateAll 以全部提出的防御性条目为分母；rateResponded 仅以法院实际回应（支持/部分支持/不支持）的条目为分母；“法院未回应”与空值不计入分母，单独计数。"
+  ],
+  "kappa": {
+    "alignedFacts": 6,
+    "factsInA": 10,
+    "factsInB": 6,
+    "fields": {
+      "kind": {
+        "n": 6,
+        "po": 1,
+        "pe": 0.2778,
+        "kappa": 1,
+        "interpretation": "几乎完全一致（almost perfect）",
+        "labels": {
+          "a": {
+            "occurAssert": 1,
+            "denyFact": 2,
+            "extinctDef": 2,
+            "remedyClaim": 1
+          },
+          "b": {
+            "occurAssert": 1,
+            "denyFact": 2,
+            "extinctDef": 2,
+            "remedyClaim": 1
+          },
+          "agree": {
+            "occurAssert": 1,
+            "denyFact": 2,
+            "extinctDef": 2,
+            "remedyClaim": 1
+          }
+        }
+      },
+      "priority": {
+        "n": 6,
+        "po": 0.8333,
+        "pe": 0.8333,
+        "kappa": 0,
+        "interpretation": "轻微（slight）",
+        "labels": {
+          "a": {
+            "主位": 5,
+            "备位": 1
+          },
+          "b": {
+            "主位": 6
+          },
+          "agree": {
+            "主位": 5
+          }
+        }
+      },
+      "courtView": {
+        "n": 6,
+        "po": 0.5,
+        "pe": 0.1944,
+        "kappa": 0.3793,
+        "interpretation": "一般（fair）",
+        "labels": {
+          "a": {
+            "部分支持": 2,
+            "不支持": 3,
+            "（空）": 1
+          },
+          "b": {
+            "部分支持": 1,
+            "法院未回应": 1,
+            "不支持": 1,
+            "（空）": 2,
+            "支持": 1
+          },
+          "agree": {
+            "部分支持": 1,
+            "不支持": 1,
+            "（空）": 1
+          }
+        }
+      },
+      "matter": {
+        "n": 6,
+        "po": 1,
+        "pe": 0.7222,
+        "kappa": 1,
+        "interpretation": "几乎完全一致（almost perfect）",
+        "labels": {
+          "a": {
+            "借款": 5,
+            "利息": 1
+          },
+          "b": {
+            "借款": 5,
+            "利息": 1
+          },
+          "agree": {
+            "借款": 5,
+            "利息": 1
+          }
+        }
+      },
+      "claimId": {
+        "n": 6,
+        "po": 1,
+        "pe": 1,
+        "kappa": null,
+        "interpretation": "不可计算（边际分布退化，观察一致率=1）",
+        "labels": {
+          "a": {
+            "Q1": 6
+          },
+          "b": {
+            "Q1": 6
+          },
+          "agree": {
+            "Q1": 6
+          }
+        }
+      },
+      "defenseFailureType": {
+        "n": 6,
+        "po": 0.6667,
+        "pe": 0.6667,
+        "kappa": 0,
+        "interpretation": "轻微（slight）",
+        "labels": {
+          "a": {
+            "（空）": 4,
+            "举证不能": 2
+          },
+          "b": {
+            "（空）": 6
+          },
+          "agree": {
+            "（空）": 4
+          }
+        }
+      }
+    },
+    "claimsOutcome": {
+      "n": 2,
+      "po": 0.5,
+      "pe": 0.5,
+      "kappa": 0,
+      "interpretation": "轻微（slight）",
+      "labels": {
+        "a": {
+          "部分支持": 2
+        },
+        "b": {
+          "部分支持": 1,
+          "支持": 1
+        },
+        "agree": {
+          "部分支持": 1
+        }
+      }
+    },
+    "notes": []
+  },
+  "bootstrap": {
+    "iterations": 120,
+    "clusters": 2,
+    "alpha": 0.05,
+    "seed": 42,
+    "metrics": {
+      "positionMacroF1": {
+        "point": 0.85,
+        "lo": 0.75,
+        "hi": 0.9,
+        "n": 3
+      },
+      "microF1": {
+        "point": 0.9153,
+        "lo": 0.8571,
+        "hi": 0.9444,
+        "n": 3
+      },
+      "matterExactAccuracy": {
+        "point": 1,
+        "lo": 1,
+        "hi": 1,
+        "n": 3
+      },
+      "priorityAccuracy": {
+        "point": 0.9167,
+        "lo": 0.875,
+        "hi": 1,
+        "n": 3
+      },
+      "targetClaimAccuracy": {
+        "point": 1,
+        "lo": 1,
+        "hi": 1,
+        "n": 3
+      },
+      "courtViewAccuracy": {
+        "point": 0.7222,
+        "lo": 0.6667,
+        "hi": 0.75,
+        "n": 3
+      },
+      "partialSupportF1": {
+        "point": 0.5,
+        "lo": 0.5,
+        "hi": 0.5,
+        "n": 2
+      },
+      "anchorHitRate": {
+        "point": 0.7667,
+        "lo": 0.65,
+        "hi": 1,
+        "n": 3
+      },
+      "hallucinatedDefenseRate": {
+        "point": 0.1111,
+        "lo": 0,
+        "hi": 0.1667,
+        "n": 3
+      },
+      "omittedDefenseRate": {
+        "point": 0.1667,
+        "lo": 0,
+        "hi": 0.5,
+        "n": 3
+      },
+      "obligationsF1": {
+        "point": 0.8889,
+        "lo": 0.6667,
+        "hi": 1,
+        "n": 3
+      },
+      "elementCoverage": {
+        "point": 0.9444,
+        "lo": 0.8333,
+        "hi": 1,
+        "n": 3
+      },
+      "normF1": {
+        "point": 0.8413,
+        "lo": 0.8333,
+        "hi": 0.8571,
+        "n": 3
+      },
+      "normTimeAccuracy": {
+        "point": 0.9333,
+        "lo": 0.9,
+        "hi": 1,
+        "n": 3
+      },
+      "adoptionRateAllPred": {
+        "point": 0.1667,
+        "lo": 0,
+        "hi": 0.25,
+        "n": 3
+      },
+      "adoptionRateRespondedPred": {
+        "point": 0.3333,
+        "lo": 0,
+        "hi": 0.5,
+        "n": 3
+      }
+    }
+  },
+  "split": {
+    "seed": 42,
+    "ratios": {
+      "train": 0.7,
+      "dev": 0.15,
+      "test": 0.15
+    },
+    "groups": [
+      {
+        "groupId": "D001",
+        "split": "train",
+        "caseIds": [
+          "G001",
+          "G002"
+        ],
+        "strata": "民间借贷纠纷"
+      },
+      {
+        "groupId": "D002",
+        "split": "train",
+        "caseIds": [
+          "G003"
+        ],
+        "strata": "买卖合同纠纷"
+      }
+    ],
+    "splits": {
+      "train": [
+        "G001",
+        "G002",
+        "G003"
+      ],
+      "dev": [],
+      "test": []
+    },
+    "counts": {
+      "train": 3,
+      "dev": 0,
+      "test": 0
+    },
+    "leakageOk": true,
+    "leakedGroups": []
+  },
+  "inputs": {
+    "gold": "evaluation/gold.sample.json",
+    "pred": "evaluation/sample-predictions.json",
+    "annotatorB": "evaluation/annotator-b.sample.json"
+  }
+}

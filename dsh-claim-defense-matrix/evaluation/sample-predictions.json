@@ -1,0 +1,375 @@
+{
+  "schemaVersion": "cdm-pred-v2",
+  "note": "含故意错误的预测样例：用于验证评测工具能否抓出幻觉引文、错页码、漏标部分支持、漏标备位、错误引用旧法与遗漏抗辩。",
+  "cases": [
+    {
+      "caseId": "G001",
+      "title": "甲诉乙民间借贷纠纷",
+      "groupId": "D001",
+      "legalDates": {
+        "contractDate": "2023-01-01",
+        "factDate": "2023-01-01",
+        "filingDate": "2023-03-01",
+        "judgmentDate": "2023-09-01"
+      },
+      "documentText": "原告甲诉称：2023年1月1日，被告乙向原告甲借款100000元，约定2023年6月1日前归还。原告请求判令：被告乙偿还借款本金100000元及利息。被告乙辩称：原告主张的借款事实不存在；退一步而言，即便借款存在，也已于2023年5月1日全部清偿。\n本院认为，原告甲与被告乙之间的民间借贷关系合法有效。被告乙主张已清偿借款，但未提供证据证明，本院不予采信，其抗辩不能成立。原告要求被告偿还借款本金的请求，本院予以部分支持。判决如下：一、被告乙于本判决生效之日起十日内偿还原告甲借款本金80000元；二、驳回原告甲的其他诉讼请求。",
+      "pageRanges": [
+        {
+          "page": 1,
+          "start": 0,
+          "end": 124
+        },
+        {
+          "page": 2,
+          "start": 125,
+          "end": 264
+        }
+      ],
+      "claims": [
+        {
+          "id": "Q1",
+          "claimant": "甲",
+          "respondent": "乙",
+          "text": "偿还借款本金100000元及利息",
+          "matter": "借款",
+          "outcome": "支持"
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "holder": "甲",
+          "counterparty": "乙",
+          "kind": "occurAssert",
+          "matter": "借款",
+          "priority": "主位",
+          "claimId": "Q1",
+          "courtView": "支持",
+          "quote": "被告乙向原告甲借款100000元",
+          "page": 1,
+          "normBasis": [
+            "mj-current-2"
+          ]
+        },
+        {
+          "id": "F2",
+          "holder": "乙",
+          "counterparty": "甲",
+          "kind": "denyFact",
+          "matter": "借款",
+          "priority": "主位",
+          "claimId": "Q1",
+          "courtView": "不支持",
+          "quote": "原告主张的借款事实不存在",
+          "page": 1,
+          "normBasis": [
+            "mj-current-15"
+          ]
+        },
+        {
+          "id": "F3",
+          "holder": "乙",
+          "counterparty": "甲",
+          "kind": "extinctDef",
+          "matter": "借款",
+          "priority": "主位",
+          "claimId": "Q1",
+          "courtView": "不支持",
+          "quote": "退一步而言，即便借款存在，也已于2023年5月1日全部清偿",
+          "page": 1,
+          "normBasis": [
+            "civil-557"
+          ]
+        },
+        {
+          "id": "F4",
+          "holder": "乙",
+          "counterparty": "甲",
+          "kind": "barDef",
+          "matter": "诉讼时效",
+          "priority": "主位",
+          "claimId": "Q1",
+          "courtView": "",
+          "quote": "原告的起诉已超过三年诉讼时效期间",
+          "page": 1,
+          "normBasis": [
+            "civil-188"
+          ]
+        },
+        {
+          "id": "F5",
+          "holder": "甲",
+          "counterparty": "乙",
+          "kind": "remedyClaim",
+          "matter": "利息",
+          "priority": "主位",
+          "claimId": "Q1",
+          "courtView": "",
+          "quote": "原告请求判令：被告乙偿还借款本金100000元及利息",
+          "page": 1,
+          "normBasis": [
+            "contract-old-107"
+          ]
+        }
+      ],
+      "obligations": [
+        {
+          "id": "O1",
+          "debtor": "乙",
+          "creditor": "甲",
+          "content": "偿还借款本金80000元",
+          "amount": "80000",
+          "quote": "被告乙于本判决生效之日起十日内偿还原告甲借款本金80000元",
+          "page": 2
+        }
+      ],
+      "reasoning": {
+        "claimReviews": [
+          {
+            "claimId": "Q1",
+            "elements": [
+              {
+                "elementId": "loan-consensus",
+                "status": "established"
+              },
+              {
+                "elementId": "loan-delivery",
+                "status": "established"
+              },
+              {
+                "elementId": "loan-due",
+                "status": "established"
+              },
+              {
+                "elementId": "loan-interest",
+                "status": "failed"
+              },
+              {
+                "elementId": "def-extinct-pay",
+                "status": "defenseRejected"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "G002",
+      "title": "乙与甲民间借贷纠纷二审",
+      "groupId": "D001",
+      "legalDates": {
+        "contractDate": "2023-01-01",
+        "factDate": "2023-01-01",
+        "filingDate": "2023-03-01",
+        "judgmentDate": "2023-11-20"
+      },
+      "documentText": "上诉人乙因与被上诉人甲民间借贷纠纷一案，不服一审判决，提起上诉。上诉人乙上诉称：一审认定借款本金错误，乙已偿还部分借款，请求撤销一审判决并改判。被上诉人甲辩称：乙的上诉请求缺乏事实依据。\n本院认为，上诉人乙关于已偿还部分借款的主张，有转账记录佐证，本院予以部分支持。一审判决认定事实部分不清，本院予以改判。判决如下：一、撤销一审判决第一项；二、乙于本判决生效之日起十日内偿还甲借款本金60000元。",
+      "pageRanges": [
+        {
+          "page": 1,
+          "start": 0,
+          "end": 93
+        },
+        {
+          "page": 2,
+          "start": 94,
+          "end": 199
+        }
+      ],
+      "claims": [
+        {
+          "id": "Q1",
+          "claimant": "乙",
+          "respondent": "甲",
+          "text": "撤销一审判决，改判乙偿还甲借款本金60000元",
+          "matter": "借款",
+          "outcome": "部分支持"
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "holder": "乙",
+          "counterparty": "甲",
+          "kind": "extinctDef",
+          "matter": "借款",
+          "priority": "主位",
+          "claimId": "Q1",
+          "proceduralStage": "二审",
+          "courtView": "部分支持",
+          "quote": "上诉人乙关于已偿还部分借款的主张，有转账记录佐证，本院予以部分支持",
+          "page": 1,
+          "normBasis": [
+            "civil-557"
+          ]
+        },
+        {
+          "id": "F2",
+          "holder": "甲",
+          "counterparty": "乙",
+          "kind": "denyFact",
+          "matter": "借款",
+          "priority": "主位",
+          "claimId": "Q1",
+          "proceduralStage": "二审",
+          "courtView": "",
+          "quote": "乙的上诉请求缺乏事实依据",
+          "page": 1
+        }
+      ],
+      "obligations": [
+        {
+          "id": "O1",
+          "debtor": "乙",
+          "creditor": "甲",
+          "content": "偿还借款本金60000元",
+          "amount": "60000",
+          "quote": "乙于本判决生效之日起十日内偿还甲借款本金60000元",
+          "page": 2
+        }
+      ],
+      "reasoning": {
+        "claimReviews": [
+          {
+            "claimId": "Q1",
+            "elements": [
+              {
+                "elementId": "loan-consensus",
+                "status": "claimed"
+              },
+              {
+                "elementId": "loan-principal",
+                "status": "claimed"
+              },
+              {
+                "elementId": "def-extinct-pay",
+                "status": "defenseUpheld"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "G003",
+      "title": "丙公司诉丁公司买卖合同纠纷",
+      "groupId": "D002",
+      "legalDates": {
+        "contractDate": "2022-03-01",
+        "factDate": "2022-04-01",
+        "filingDate": "2023-02-10",
+        "judgmentDate": "2023-07-15"
+      },
+      "documentText": "原告丙公司诉称：2022年3月，原告与被告丁公司签订《钢材买卖合同》，约定原告供应钢材500吨，货款共计200万元。原告已按约交货，被告尚欠货款80万元未付，请求判令被告支付货款80万元及违约金。被告丁公司辩称：原告交付的钢材存在质量问题，且被告已支付货款120万元。\n本院认为，原、被告签订的买卖合同合法有效，原告已履行交货义务。被告关于质量问题的抗辩，未在检验期间内提出且未提供证据，本院不予支持。被告主张已付款120万元，与查明事实相符，本院予以确认。原告请求被告支付剩余货款80万元的请求，本院予以支持。判决如下：被告丁公司于本判决生效之日起十日内支付原告丙公司货款80万元。",
+      "pageRanges": [
+        {
+          "page": 1,
+          "start": 0,
+          "end": 134
+        },
+        {
+          "page": 2,
+          "start": 135,
+          "end": 292
+        }
+      ],
+      "claims": [
+        {
+          "id": "Q1",
+          "claimant": "丙公司",
+          "respondent": "丁公司",
+          "text": "支付货款80万元及违约金",
+          "matter": "货款",
+          "outcome": "支持"
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "holder": "丙公司",
+          "counterparty": "丁公司",
+          "kind": "occurAssert",
+          "matter": "货款",
+          "priority": "主位",
+          "claimId": "Q1",
+          "courtView": "支持",
+          "quote": "原告已按约交货，被告尚欠货款80万元未付",
+          "page": 1,
+          "normBasis": [
+            "civil-626"
+          ]
+        },
+        {
+          "id": "F2",
+          "holder": "丙公司",
+          "counterparty": "丁公司",
+          "kind": "remedyClaim",
+          "matter": "违约金",
+          "priority": "主位",
+          "claimId": "Q1",
+          "courtView": "支持",
+          "quote": "请求判令被告支付货款80万元及违约金",
+          "page": 1,
+          "normBasis": [
+            "civil-585"
+          ]
+        },
+        {
+          "id": "F3",
+          "holder": "丁公司",
+          "counterparty": "丙公司",
+          "kind": "denyFact",
+          "matter": "货款",
+          "priority": "主位",
+          "claimId": "Q1",
+          "courtView": "不支持",
+          "quote": "原告交付的钢材存在质量问题",
+          "page": 1,
+          "normBasis": [
+            "civil-615"
+          ]
+        }
+      ],
+      "obligations": [
+        {
+          "id": "O1",
+          "debtor": "丁公司",
+          "creditor": "丙公司",
+          "content": "支付货款80万元",
+          "amount": "800000",
+          "quote": "被告丁公司于本判决生效之日起十日内支付原告丙公司货款80万元",
+          "page": 2
+        }
+      ],
+      "reasoning": {
+        "claimReviews": [
+          {
+            "claimId": "Q1",
+            "elements": [
+              {
+                "elementId": "sale-contract",
+                "status": "established"
+              },
+              {
+                "elementId": "sale-delivery",
+                "status": "established"
+              },
+              {
+                "elementId": "sale-price",
+                "status": "established"
+              },
+              {
+                "elementId": "sale-due",
+                "status": "established"
+              },
+              {
+                "elementId": "def-quality",
+                "status": "defenseRejected"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

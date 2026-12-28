@@ -1,0 +1,21 @@
+% 需要导言区：\usepackage{booktabs}
+\begin{table}[htbp]
+  \centering
+  \caption{八位置抽取分项结果}
+  \label{tab:cdm-pos}
+  \begin{tabular}{llrrrrrrrr}
+    \toprule
+    位置 & Kind & 金标准 & 预测 & TP & FP & FN & P & R & Micro-F1 & Macro-F1 \\
+    \midrule
+    发生主张 & occurAssert & 2 & 2 & 2 & 0 & 0 & 1 & 1 & 1 & 1 \\
+    事实否认 & denyFact & 3 & 3 & 3 & 0 & 0 & 1 & 1 & 1 & 1 \\
+    形成变动 & formation & 0 & 0 & 0 & 0 & 0 & — & — & — & — \\
+    救济请求 & remedyClaim & 2 & 2 & 2 & 0 & 0 & 1 & 1 & 1 & 1 \\
+    权利障碍抗辩 & barrierDef & 0 & 0 & 0 & 0 & 0 & — & — & — & — \\
+    权利消灭抗辩 & extinctDef & 3 & 2 & 2 & 0 & 1 & 1 & 0.667 & 0.800 & 0.667 \\
+    权利阻止抗辩 & barDef & 0 & 1 & 0 & 1 & 0 & 0 & — & 0 & 0 \\
+    再抗辩 & rebuttal & 0 & 0 & 0 & 0 & 0 & — & — & — & — \\
+    \bottomrule
+  \end{tabular}
+  \par\smallskip{\footnotesize 注：Precision/Recall/Micro-F1 为跨案池化口径；Macro-F1 为案件级 F1 的算术平均。}
+\end{table}

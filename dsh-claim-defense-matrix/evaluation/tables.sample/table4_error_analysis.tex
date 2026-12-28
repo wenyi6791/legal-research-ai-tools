@@ -1,0 +1,25 @@
+% 需要导言区：\usepackage{booktabs}
+\begin{table}[htbp]
+  \centering
+  \caption{错误分析与幻觉控制}
+  \label{tab:cdm-error}
+  \begin{tabular}{llcc}
+    \toprule
+    指标 & Metric & 均值/总数 & 95\% CI \\
+    \midrule
+    缺引文比例（预测事实） & Missing quote rate & 0 & — \\
+    虚构抗辩率 & Hallucinated defense rate & 0.111 & 0.111 [0, 0.167] \\
+    遗漏抗辩率 & Omitted defense rate & 0.167 & 0.167 [0, 0.500] \\
+    引文页码锚点命中率 & Citation anchor hit rate & 0.767 & 0.767 [0.650, 1] \\
+    “部分支持”专项 F1 & Partial-support f1 & 0.500 & 0.500 [0.500, 0.500] \\
+    要件覆盖率 & Element coverage & 0.944 & 0.944 [0.833, 1] \\
+    法条时点适用正确率 & Norm time-valid acc. & 0.933 & 0.933 [0.900, 1] \\
+    法条时点违规条数 & Norm time violations (total) & 1 & — \\
+    法条时点未判定条数 & Norm time unevaluated (total) & 0 & — \\
+    预测事实引文受检条数 & Anchors checked (total) & 10 & — \\
+    缺要件检视的案件数 & Cases w/o element review & 0 & — \\
+    缺原文无法检锚点的案件数 & Cases w/o document text & 0 & — \\
+    \bottomrule
+  \end{tabular}
+  \par\smallskip{\footnotesize 注：引文锚点命中率要求引文逐字出现在其所标注页码；时点未判定指缺少日期或条文未收录，不计入正确率分母。}
+\end{table}

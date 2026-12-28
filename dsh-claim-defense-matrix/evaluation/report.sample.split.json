@@ -1,0 +1,43 @@
+{
+  "seed": 42,
+  "ratios": {
+    "train": 0.7,
+    "dev": 0.15,
+    "test": 0.15
+  },
+  "counts": {
+    "train": 3,
+    "dev": 0,
+    "test": 0
+  },
+  "leakageOk": true,
+  "note": "同 groupId（同一纠纷的一审/二审/再审）只进入一个子集；请勿依据 test 结果调参。",
+  "splits": {
+    "train": [
+      "G001",
+      "G002",
+      "G003"
+    ],
+    "dev": [],
+    "test": []
+  },
+  "groups": [
+    {
+      "groupId": "D001",
+      "split": "train",
+      "caseIds": [
+        "G001",
+        "G002"
+      ],
+      "strata": "民间借贷纠纷"
+    },
+    {
+      "groupId": "D002",
+      "split": "train",
+      "caseIds": [
+        "G003"
+      ],
+      "strata": "买卖合同纠纷"
+    }
+  ]
+}
