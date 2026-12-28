@@ -1,8 +1,11 @@
-# 霍菲尔德法律关系矩阵（DSH 插件）
+# 法学研究 AI 工具：霍菲尔德矩阵与 DSH 工作流
 
-一个面向法学学习与形式化建模的本地工具：把案件事实拆成「主体—法律关系位置—同一事项」，自动补全二主体 × 八位置的对应关系，并按事项检查冲突、缺口与不对应。
+本仓库包含两类用于法学学习与研究的本地工具：
 
-> 仅用于教学演示与形式化建模，不构成法律意见。工具校验的是**你录入之主张的形式一致性**，不是对案件事实或法律结论的实质判断。
+1. **霍菲尔德法律关系矩阵**：自研 DSH 插件，把案件事实拆成「主体—法律关系位置—同一事项」，自动补全二主体 × 八位置的对应关系，并按事项检查冲突、缺口与不对应。
+2. **review-lab-pipelines**：把 `gap-analysis`（研究缺口识别与核验）与 `review-gen`（中文文献综述生成）两条 review-lab 工作流封装为 DSH 技能，含 2 个技能、12 张角色卡。
+
+> 霍菲尔德矩阵仅用于教学演示与形式化建模，不构成法律意见。它校验的是**你录入之主张的形式一致性**，不是对案件事实或法律结论的实质判断。两个工作流输出也都只是研究辅助，不替代原典、规范与事实核验。
 
 ## 这个仓库里有什么
 
@@ -15,6 +18,12 @@
 │  ├─ package.json
 │  ├─ cordis.patch.yml
 │  └─ README.md                 # 完整用法、数据结构与局限
+├─ review-lab-pipelines/        # gap-analysis + review-gen 两个 DSH 技能
+│  ├─ lib/index.js              # 注册两个技能
+│  ├─ skills/                   # SKILL.md、12 张角色卡、阶段模板
+│  ├─ scripts/verify-install.mjs # 不联网的可移植自检
+│  ├─ INSTALL.md                # 安装与排障
+│  └─ README.md                 # 用途、来源与差异说明
 ├─ docs/screenshots/            # 实际界面截图（已裁去侧栏）
 └─ LICENSE
 ```
@@ -31,7 +40,18 @@
 
 ![霍菲尔德法律关系矩阵工作台](docs/screenshots/hohfeld-workbench.webp)
 
-## 安装
+## gap-analysis 与 review-gen（review-lab-pipelines）
+
+`review-lab-pipelines` 是同一仓库中的第二个本地插件包，来自课程 `review-lab` 的 OpenCode 工作流，由本人整理为 DSH 的技能 + subagent 派发：
+
+- **gap-analysis**：核验“研究空白”是否成立，并把候选带证据、难度与人工裁决列出（1 个末端闸口，5 张角色卡）。
+- **review-gen**：从文献池到有结构、有引用核对的中文综述（4 个研究判断闸口，7 张角色卡）。
+
+安装方式与霍菲尔德插件相同：在 DSH 插件管理器中选择本仓库内 **`review-lab-pipelines` 目录本身**。用法、自检与 Zotero 降级说明详见其 [README](review-lab-pipelines/README.md) 与 [INSTALL.md](review-lab-pipelines/INSTALL.md)。
+
+这两个流程仅辅助检索、抽取、核验与写作；文献是否纳入、选哪个大纲、保留哪些 gap、最终引用是否成立，由人裁决并承担责任。本次公开的版本仅含这两个技能，不含原包中的 `proposal-gen`。
+
+## 安装霍菲尔德矩阵插件
 
 要求：DeepSeek Harness `>=0.2.2-rc.3`，以及 Node.js 22+（仅本地测试/开发需要）。本项目在 **DSH 桌面版 0.3.0-rc.4** 实测通过；DSH 仍在快速迭代，更新版本请先运行自检，必要时查看 DSH 官方安装文档。
 
@@ -83,5 +103,4 @@ HOHFELD IMPORT TESTS: PASS
 
 - 项目由作者（GitHub：[@wenyi6791](https://github.com/wenyi6791)）构思、设计验收并维护；开发过程得到 DeepSeek Harness 中 AI 编码助手的辅助。
 - 规则校验、原文识别与 UI 皆为本地代码，不使用外部 API、不产生模型调用费用。
-- 以 MIT License 发布，详见 [LICENSE](LICENSE)。霍菲尔德八概念的学理归属属于法理学既有讨论；本仓库只对软件实现负责。
-
+- 打包代码、说明与霍菲尔德矩阵以 MIT License 发布，详见 [LICENSE](LICENSE)。霍菲尔德八概念的学理归属属于法理学既有讨论；本仓库只对软件实现负责。`review-lab-pipelines/skills` 中来自 review-lab 的角色文本保留其原始来源标注，其权利归原作者；若原作者有异议将调整相应内容。

@@ -1,0 +1,46 @@
+{
+  "name": "review-lab-pipelines",
+  "version": "0.1.0",
+  "description": "将 review-lab 的 gap-analysis 与 review-gen 两条 OpenCode 工作流打包为 DSH 技能：12 张角色卡、编排规程与人在环闸口，供法学研究中的选题核验和文献综述使用。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "bundle",
+    "skill",
+    "review-gen",
+    "gap-analysis",
+    "literature-review"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "lib",
+    "skills",
+    "scripts",
+    "cordis.patch.yml",
+    "README.md",
+    "INSTALL.md"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/dsh": ">=0.1.2-rc.1 <0.3.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh": {
+      "optional": true
+    }
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+# review-lab-pipelines bundle patch
+#
+# 只做一件事：把本包入口插进组合树。
+#   - 自注册行 `name` = 本包包名 → loader 按包名解析 `package.json#main`（lib/index.js），
+#     入口在那里用 ctx.skills.register() 注册 2 个技能（review-gen / gap-analysis）。
+#   - 没有这一行，则「包进了 profile 的 bundles」≠「入口被执行」——技能不会注册（论衡 v18.0.0 的
+#     真实事故形态；本行是机械防线，scripts/check-bundle.mjs 会断言它存在）。
+#
+# 刻意保持**零 `!!js`**：本包不需要加载期求值（不分档、不读 env、不做行级门控），
+# 因此安装本包不新增任何「以宿主完整 Node 权限在加载期执行」的表达式。
+# 若后续要加分档 subagent 工具，须照论衡的做法补执行面披露并让主人 review。
+- insert:
+    - id: review-lab-pipelines
+      name: review-lab-pipelines
